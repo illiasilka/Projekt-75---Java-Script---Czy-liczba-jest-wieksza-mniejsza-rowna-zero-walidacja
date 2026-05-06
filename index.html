@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java script (Zadanie 1)</title>
+    <script>
+
+        function sprawdz() //nagłówek//
+        {
+            let liczba = document.getElementById("pole").value;
+
+            if(liczba=="") document.getElementById("wynik").innerHTML="Podaj liczbę";
+            else if(liczba>0) document.getElementById("wynik").innerHTML="dodatnia";
+            else if(liczba<0) document.getElementById("wynik").innerHTML="ujemna";
+            else if (liczba==0) document.getElementById("wynik").innerHTML="zero";
+            else document.getElementById("wynik").innerHTML="to nie jest liczba. You know nothing john snow";
+            
+
+
+        }
+
+    </script>
+</head>
+<body>
+    <input type="text" id="pole" >
+    <input type="submit" value="Sprawdź" id="sprawdz" onclick="sprawdz()"/>
+    
+    <div id="wynik"></div>
+</body>
+</html>
